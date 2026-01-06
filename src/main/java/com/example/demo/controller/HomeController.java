@@ -20,6 +20,7 @@ public class HomeController {
     public HashMap<String, Object> postMethodName() {
 
         String msg = "Hello Api Success";
+        msg += "test code add";
 
         HashMap<String, Object> result = new HashMap<String, Object>();
 
